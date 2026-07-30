@@ -1,9 +1,25 @@
+import { Container } from "../../components/Container";
 import { Preset } from "../../components/Preset";
 export function NotFound() {
   return (
     <Preset>
-      <h1>A pagina não existe ou foi excluida</h1>
-      <h2 className="pt-44">Erro 404</h2>
+      <Container>
+        {" "}
+        <h1
+          style={{
+            fontSize: "clamp(38px, 6vw, 68px)",
+            fontWeight: 800,
+            letterSpacing: "-0.04em",
+            lineHeight: 1.05,
+            color: "var(--text)",
+            marginBottom: 20,
+          }}
+        >
+          Pagina não encontrada
+          <br />
+          <span style={{ color: "#2563eb" }}> 404</span>
+        </h1>
+      </Container>
     </Preset>
   );
 }

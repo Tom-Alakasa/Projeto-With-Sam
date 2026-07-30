@@ -1,15 +1,22 @@
 .card {
   width: 280px;
+  height: 250px;
   padding: 20px;
   border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: var(--surface-1, #ffffff);
+  border: 1px solid var(--border, #e5e7eb);
+  box-shadow: var(--shadow-sm, 0 4px 12px rgba(0, 0, 0, 0.1));
   text-align: center;
-  transition: 0.3s;
+  transition:
+    transform 0.3s var(--ease, ease),
+    background-color 0.3s,
+    border-color 0.3s;
 }
 
 .card:hover {
   transform: translateY(-5px);
+  cursor: pointer;
+  box-shadow: var(--shadow-md, 0 8px 20px rgba(0, 0, 0, 0.15));
 }
 
 .cardIcon {
@@ -17,17 +24,27 @@
   height: 70px;
   margin: 0 auto 15px;
   border-radius: 50%;
-  background: #2563eb;
-  color: white;
+  background: var(--color-blue-500, rgba(37, 99, 235, 0.15));
+  color: var(--color-purple-50, #2563eb);
   display: flex;
   align-items: center;
   justify-content: center;
+  transition:
+    background-color 0.3s,
+    color 0.3s;
 }
 
 .card h3 {
   margin: 10px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text, #111827);
+  transition: color 0.3s;
 }
 
 .card p {
-  color: #666;
+  color: var(--text-secondary, #6b7280);
+  font-size: 14px;
+  line-height: 1.5;
+  transition: color 0.3s;
 }

@@ -1,13 +1,28 @@
 :root {
+  /* Cores Base (Light) */
+  --bg-nav: rgba(255, 255, 255, 0.85);
   --a: #2563eb;
   --a-hover: #1d4ed8;
   --text: #111827;
   --text-secondary: #6b7280;
-  --text-on-accent: #fff;
+  --text-on-accent: #ffffff;
   --border: #e5e7eb;
-  --shadow-accent: 0 8px 20px rgba(91, 91, 247, 0.2);
+  --shadow-accent: 0 8px 20px rgba(37, 99, 235, 0.2);
+
+  /* Utilitários */
   --radius-sm: 10px;
   --ease: ease;
+}
+
+/* ===== Tema Escuro ===== */
+[data-theme="dark"] {
+  --bg-nav: rgba(2, 6, 23, 0.85);
+  --a: #3b82f6;
+  --a-hover: #2563eb;
+  --text: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --border: #1e293b;
+  --shadow-accent: 0 8px 20px rgba(59, 130, 246, 0.35);
 }
 
 * {
@@ -21,12 +36,14 @@
   top: 0;
   left: 0;
   right: 0;
-  transition: 0.3s;
-  background: transparent;
   z-index: 1000;
-  background: rgba(241, 241, 248, 0.88);
+  background: var(--bg-nav);
   backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
+  transition:
+    background 0.3s,
+    border-color 0.3s;
 }
 
 .container {
@@ -48,10 +65,9 @@
 .links a {
   text-decoration: none;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 500;
-  transition: 0.2s;
-  font-size: medium;
+  transition: color 0.2s;
 }
 
 .links a:hover {
@@ -67,31 +83,40 @@
   border-radius: var(--radius-sm);
 
   background: var(--a);
-  color: white;
+  color: var(--text-on-accent);
   text-decoration: none;
   font-weight: 600;
   font-size: 14px;
 
   box-shadow: var(--shadow-accent);
-  transition: 0.2s;
+  transition: all 0.2s var(--ease);
 }
 
 .btn-download:hover {
   background: var(--a-hover);
   transform: translateY(-1px);
 }
+
 .nav-buttons-area {
   display: flex;
+  align-items: center;
 }
+
 .color-button {
   padding: 5px;
-  margin-left: 5px;
-  border-style: none;
-  background-color: rgba(255, 255, 255, 0);
+  margin-left: 8px;
+  border: none;
+  background-color: transparent;
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  transition: color 0.2s;
 }
+
 .color-button:hover {
   cursor: pointer;
+  color: var(--text);
 }
+
 @media (max-width: 600px) {
   .links {
     display: none;

@@ -1,15 +1,16 @@
 import "./styles.css";
 import "./";
 import { Logo } from "../Logo";
+import { Link } from "react-router";
 export default function Nav() {
   return (
     <nav id="navbar">
       <div className="container">
         <Logo></Logo>
         <div className="links">
-          <a href="#">Como usar</a>
-          <a href="#">Preços</a>
-          <a href="#">Quem somos?</a>
+          <Link to={"/howuse"}>Como usar</Link>
+          <Link to={"/prices"}>Preços</Link>
+          <Link to={"/us"}>Quem somos?</Link>
         </div>
         <div className="nav-buttons-area">
           <a href="#download" className="btn-download">
@@ -30,8 +31,8 @@ export default function Nav() {
               />
             </svg>
           </a>
-        
         </div>
+        
       </div>
     </nav>
   );

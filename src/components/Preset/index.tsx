@@ -11,6 +11,7 @@ export function Preset({ children }: presetChildren) {
     <>
       <Nav></Nav>
       {children}
+
       <Footer></Footer>
     </>
   );

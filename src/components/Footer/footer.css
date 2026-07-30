@@ -35,7 +35,7 @@
   align-items: center;
   gap: 8px;
   padding: 13px 28px;
-  background: white;
+  background: var(--color-white);
   color: var(--a-active);
   border-radius: var(--radius-md);
   text-decoration: none;

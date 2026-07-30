@@ -1,10 +1,37 @@
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
 :root {
   /* ==========================================
      🎨 AXIOM WORKSPACE DESIGN SYSTEM
      ========================================== */
+  --surface-0: #f8fafc;
+  --surface-1: #ffffff;
+  --surface-2: #f1f5f9;
 
+  --aside: #ffffff;
+
+  --a: #2563eb;
+  --a-hover: #1d4ed8;
+  --a-soft: rgba(37, 99, 235, 0.1);
+  --a-text-on: #2563eb;
+
+  --good: #22c55e;
+
+  --warm-soft: #fef3c7;
+  --warm-text-on: #92400e;
+
+  --text-tertiary: #94a3b8;
+
+  --border-strong: #94a3b8;
+
+  --text-on-accent: white;
+
+  --shadow-accent: 0 10px 30px rgba(37, 99, 235, 0.25);
+
+  --ease: ease;
+
+  --font-ui: "Inter", sans-serif;
+  --font-mono: monospace;
   /* ===== Brand ===== */
   --primary: #2563eb;
   --primary-hover: #1d4ed8;
@@ -80,43 +107,98 @@
 }
 
 [data-theme="dark"] {
+  /* ===== Brand ===== */
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --primary-light: rgba(59, 130, 246, 0.15);
+
+  /* ===== Status ===== */
+  --success: #22c55e;
+  --success-light: rgba(34, 197, 94, 0.15);
+
+  --warning: #f59e0b;
+  --warning-light: rgba(245, 158, 11, 0.15);
+
+  --danger: #ef4444;
+  --danger-light: rgba(239, 68, 68, 0.15);
+
+  --info: #8b5cf6;
+  --info-light: rgba(139, 92, 246, 0.15);
+
+  /* ===== Background ===== */
   --background: #020617;
   --surface: #0f172a;
-  --surface-secondary: #1e293b;
-  --surface-hover: #334155;
+  --surface-secondary: #111827;
+  --surface-hover: #1e293b;
 
+  /* ===== Sidebar ===== */
   --sidebar: #020617;
   --sidebar-hover: #0f172a;
   --sidebar-active: #2563eb;
   --sidebar-text: #cbd5e1;
 
+  /* ===== Text ===== */
   --text: #f8fafc;
   --text-secondary: #cbd5e1;
   --text-muted: #94a3b8;
-  --text-inverse: #ffffff;
+  --text-inverse: #020617;
 
-  --border: #334155;
-  --border-light: #475569;
-  --border-dark: #64748b;
+  /* ===== Borders ===== */
+  --border: #1e293b;
+  --border-light: #334155;
+  --border-dark: #475569;
 
-  --input-bg: #1e293b;
+  /* ===== Inputs ===== */
+  --input-bg: #0f172a;
   --input-border: #334155;
   --input-focus: #3b82f6;
   --placeholder: #64748b;
 
+  /* ===== Buttons ===== */
+  --button-primary: #2563eb;
+  --button-primary-hover: #1d4ed8;
+
   --button-secondary: #1e293b;
   --button-secondary-hover: #334155;
 
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.35);
-  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.45);
+  /* ===== Shadows ===== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.45);
+
+  --surface-0: #020617;
+  --surface-1: #0f172a;
+  --surface-2: #111827;
+
+  --aside: #020617;
+
+  --a: #2563eb;
+  --a-hover: #1d4ed8;
+  --a-soft: rgba(37, 99, 235, 0.15);
+  --a-text-on: #60a5fa;
+
+  --good: #22c55e;
+
+  --warm-soft: rgba(245, 158, 11, 0.12);
+  --warm-text-on: #fbbf24;
+
+  --text-tertiary: #64748b;
+
+  --border-strong: #475569;
+
+  --text-on-accent: #ffffff;
+
+  --shadow-accent: 0 10px 30px rgba(37, 99, 235, 0.35);
+
+  --ease: ease;
+
 }
 
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: "Google Sans", sans-serif;
+  font-family: "Inter", sans-serif;
 }
 
 html {
