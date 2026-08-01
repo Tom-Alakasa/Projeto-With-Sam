@@ -5,10 +5,6 @@ export default function Footer() {
   return (
     <>
       <footer className="footer">
-        
-
-        <div className="footer-grid"></div>
-
         <div className="footer-bottom">
           <Logo></Logo>
 

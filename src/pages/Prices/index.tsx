@@ -6,16 +6,27 @@ export function Prices() {
   return (
     <Preset>
       <Container>
-        <div className="min-h-screen bg-slate-50 text-slate-900 font-sans py-12 px-6">
+        <div
+          style={{
+            padding: "15px",
+            backgroundColor: "var(--background)",
+            color: "var(--text)",
+          }}
+          className="min-h-screen text-slate-900 font-sans py-12 px-6"
+        >
           <main className="max-w-5xl mx-auto flex flex-col items-center">
             <section
-              style={{ paddingBottom: "40px", padding: "40px" }}
+              style={{
+                paddingBottom: "40px",
+                padding: "40px",
+                color: "var(--text)",
+              }}
               className="gap-4 text-center mb-12 flex flex-col items-center"
             >
-              <h2 className="text-3xl md:text-4xl font-extrabold mb-4 text-slate-900">
+              <h2 className="text-3xl md:text-4xl font-extrabold mb-4">
                 Comece grátis, evolua quando precisar
               </h2>
-              <p className="text-slate-600 max-w-xl mx-auto text-base">
+              <p className=" max-w-xl mx-auto text-base">
                 Aproveite as ferramentas essenciais sem pagar nada ou libere o
                 potencial completo do seu negócio com o plano Premium.
               </p>
@@ -26,7 +37,7 @@ export function Prices() {
               {/* Plano Gratuito */}
               <div
                 style={{ paddingBottom: "40px", padding: "40px" }}
-                className=" p-8 justify-center rounded-2xl border border-slate-200 flex flex-col  shadow-sm hover:shadow-md transition-shadow items-center text-center sm:items-start sm:text-left"
+                className="bg-slate-100 p-8 justify-center rounded-2xl border border-slate-200 flex flex-col  shadow-sm hover:shadow-md transition-shadow items-center text-center sm:items-start sm:text-left "
               >
                 <div className="w-full flex flex-col items-center sm:items-start">
                   <h3 className="text-xl font-bold text-slate-900 mb-2">
@@ -75,7 +86,7 @@ export function Prices() {
               {/* Plano Premium */}
               <div
                 style={{ paddingBottom: "40px", padding: "40px" }}
-                className="bg-white p-8 rounded-2xl border-2 border-blue-600 flex flex-col justify-between shadow-lg relative items-center text-center sm:items-start sm:text-left"
+                className="bg-slate-100 p-8 rounded-2xl border-2 border-blue-600 flex flex-col justify-between shadow-lg relative items-center text-center sm:items-start sm:text-left"
               >
                 <div className="w-full flex flex-col items-center sm:items-start">
                   <h3 className="text-xl font-bold text-slate-900 mb-2">

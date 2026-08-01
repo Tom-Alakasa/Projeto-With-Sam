@@ -52,9 +52,7 @@ export default function Stats() {
             >
               {s.label}
             </div>
-            <div style={{ fontSize: 12, color: "var(--text-tertiary)" }}>
-              {s.sub}
-            </div>
+            <div style={{ fontSize: 12, color: "var(--text-tertiary)" }}></div>
           </div>
         ))}
       </div>

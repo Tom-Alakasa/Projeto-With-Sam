@@ -130,6 +130,7 @@
   --surface: #0f172a;
   --surface-secondary: #111827;
   --surface-hover: #1e293b;
+  --sidebar: #02061700;
 
   /* ===== Sidebar ===== */
   --sidebar: #020617;
@@ -191,7 +192,6 @@
   --shadow-accent: 0 10px 30px rgba(37, 99, 235, 0.35);
 
   --ease: ease;
-
 }
 
 * {
