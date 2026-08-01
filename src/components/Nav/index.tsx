@@ -2,6 +2,9 @@ import "./styles.css";
 import "./";
 import { Logo } from "../Logo";
 import { Link } from "react-router";
+import { Butao } from "../Butao";
+import { BiDownload } from "react-icons/bi";
+
 export default function Nav() {
   return (
     <nav id="navbar">
@@ -13,26 +16,8 @@ export default function Nav() {
           <Link to={"/us"}>Quem somos?</Link>
         </div>
         <div className="nav-buttons-area">
-          <a href="#download" className="btn-download">
-            Baixar
-            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-              <path
-                d="M6 1v7M3 5.5l3 3 3-3"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-              <path
-                d="M1 9.5h10"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-              />
-            </svg>
-          </a>
+          <Butao texto="Baixar" icon={<BiDownload></BiDownload>}></Butao>
         </div>
-        
       </div>
     </nav>
   );
