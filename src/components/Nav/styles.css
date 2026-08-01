@@ -116,9 +116,18 @@
   cursor: pointer;
   color: var(--text);
 }
+.side-btn {
+  display: none;
+}
 
 @media (max-width: 600px) {
   .links {
+    display: none;
+  }
+  .side-btn {
+    display: block;
+  }
+  .btn-download {
     display: none;
   }
 }

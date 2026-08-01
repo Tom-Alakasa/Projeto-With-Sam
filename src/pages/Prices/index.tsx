@@ -67,7 +67,7 @@ export function Prices() {
                   </ul>
                 </div>
 
-                <button className="w-full py-3 px-4 rounded-xl font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 transition-colors cursor-pointer">
+                <button className="w-40 h-10 py-3 px-6 rounded-sm font-semibold bg-cyan-500 hover:bg-cyan-600 text-white transition-colors duration-200 shadow-sm hover:shadow active:scale-[0.99] cursor-pointer">
                   Começar Agora
                 </button>
               </div>
@@ -77,10 +77,6 @@ export function Prices() {
                 style={{ paddingBottom: "40px", padding: "40px" }}
                 className="bg-white p-8 rounded-2xl border-2 border-blue-600 flex flex-col justify-between shadow-lg relative items-center text-center sm:items-start sm:text-left"
               >
-                <span className="absolute -top-3.5 right-1/2 translate-x-1/2 sm:translate-x-0 sm:right-6 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-                  Mais Popular
-                </span>
-
                 <div className="w-full flex flex-col items-center sm:items-start">
                   <h3 className="text-xl font-bold text-slate-900 mb-2">
                     Premium
@@ -121,9 +117,7 @@ export function Prices() {
                   </ul>
                 </div>
 
-                <Butao
-                  texto="Testar 7 Dias Grátis"
-                ></Butao>
+                <Butao texto="Testar 7 Dias Grátis"></Butao>
               </div>
             </section>
           </main>

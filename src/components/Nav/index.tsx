@@ -4,6 +4,7 @@ import { Logo } from "../Logo";
 import { Link } from "react-router";
 import { Butao } from "../Butao";
 import { BiDownload } from "react-icons/bi";
+import { SideBtn } from "../SideBtn";
 
 export default function Nav() {
   return (
@@ -17,6 +18,7 @@ export default function Nav() {
         </div>
         <div className="nav-buttons-area">
           <Butao texto="Baixar" icon={<BiDownload></BiDownload>}></Butao>
+          <SideBtn></SideBtn>
         </div>
       </div>
     </nav>

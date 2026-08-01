@@ -28,7 +28,7 @@ export function Us() {
             {/* Chamada para Ação Final */}
             <section className="text-center pt-8  w-full flex flex-col items-center">
               <h3 className="text-2xl font-bold text-slate-900 mb-2">
-                Faca parte da nossa história
+                Faça parte da nossa história
               </h3>
               <p className="text-slate-600 text-sm mb-6 max-w-md">
                 Comece agora mesmo a organizar seu negócio com as ferramentas
